@@ -2,4 +2,4 @@
 
 The Shell Scripts included in this Repository can be used to enable an external reset on the Raspberry Pi. Therefore a circuit was constructed, which makes use of two optocouplers to make a reset possible. The Shell Scripts make an automated reset on the Raspberry Pi possible by using the command-line tool `ping` to monitor Raspberry Pis and reset them remotely by using the tool `ssh`. By using those two tools it is possible to operate the scripts without installing additional libraries.
 
-![](https://github.com/hcocos/Reset_Pi/blob/master/Plan/Testenvironment.jpg)
+![Test Environment](https://github.com/hcocos/Reset_Pi/blob/master/images/Testenvironment.jpg)
